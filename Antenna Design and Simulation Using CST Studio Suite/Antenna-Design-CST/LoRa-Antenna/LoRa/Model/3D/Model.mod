@@ -1,0 +1,348 @@
+'# MWS Version: Version 2018.0 - Oct 26 2017 - ACIS 27.0.2 -
+
+'# length = mm
+'# frequency = GHz
+'# time = ns
+'# frequency range: fmin = 0.0 fmax = 2
+'# created = '[VERSION]2018.0|27.0.2|20171026[/VERSION]
+
+
+'@ use template: LoRa.cfg
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+'set the units
+With Units
+    .Geometry "mm"
+    .Frequency "GHz"
+    .Voltage "V"
+    .Resistance "Ohm"
+    .Inductance "H"
+    .TemperatureUnit  "Kelvin"
+    .Time "ns"
+    .Current "A"
+    .Conductance "Siemens"
+    .Capacitance "F"
+End With
+'----------------------------------------------------------------------------
+Plot.DrawBox True
+With Background
+     .Type "Normal"
+     .Epsilon "1.0"
+     .Mu "1.0"
+     .XminSpace "0.0"
+     .XmaxSpace "0.0"
+     .YminSpace "0.0"
+     .YmaxSpace "0.0"
+     .ZminSpace "0.0"
+     .ZmaxSpace "0.0"
+End With
+With Boundary
+     .Xmin "expanded open"
+     .Xmax "expanded open"
+     .Ymin "expanded open"
+     .Ymax "expanded open"
+     .Zmin "expanded open"
+     .Zmax "expanded open"
+     .Xsymmetry "none"
+     .Ysymmetry "none"
+     .Zsymmetry "none"
+End With
+' switch on FD-TET setting for accurate farfields
+FDSolver.ExtrudeOpenBC "True"
+Mesh.FPBAAvoidNonRegUnite "True"
+Mesh.ConsiderSpaceForLowerMeshLimit "False"
+Mesh.MinimumStepNumber "5"
+Mesh.RatioLimit "20"
+Mesh.AutomeshRefineAtPecLines "True", "10"
+With MeshSettings
+     .SetMeshType "Hex"
+     .Set "RatioLimitGeometry", "20"
+     .Set "EdgeRefinementOn", "1"
+     .Set "EdgeRefinementRatio", "10"
+End With
+With MeshSettings
+     .SetMeshType "Tet"
+     .Set "VolMeshGradation", "1.5"
+     .Set "SrfMeshGradation", "1.5"
+End With
+With MeshSettings
+     .SetMeshType "HexTLM"
+     .Set "RatioLimitGeometry", "20"
+End With
+PostProcess1D.ActivateOperation "vswr", "true"
+PostProcess1D.ActivateOperation "yz-matrices", "true"
+With MeshSettings
+     .SetMeshType "Srf"
+     .Set "Version", 1
+End With
+IESolver.SetCFIEAlpha "1.000000"
+With FarfieldPlot
+	.ClearCuts ' lateral=phi, polar=theta
+	.AddCut "lateral", "0", "1"
+	.AddCut "lateral", "90", "1"
+	.AddCut "polar", "90", "1"
+End With
+'----------------------------------------------------------------------------
+With MeshSettings
+     .SetMeshType "Hex"
+     .Set "Version", 1%
+End With
+With Mesh
+     .MeshType "PBA"
+End With
+'set the solver type
+ChangeSolverType("HF Time Domain")
+
+
+'@ activate local coordinates
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+WCS.ActivateWCS "local"
+
+
+'@ define material: Copper (annealed)
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+With Material
+     .Reset
+     .Name "Copper (annealed)"
+     .Folder ""
+.FrqType "static"
+.Type "Normal"
+.SetMaterialUnit "Hz", "mm"
+.Epsilon "1"
+.Mu "1.0"
+.Kappa "5.8e+007"
+.TanD "0.0"
+.TanDFreq "0.0"
+.TanDGiven "False"
+.TanDModel "ConstTanD"
+.KappaM "0"
+.TanDM "0.0"
+.TanDMFreq "0.0"
+.TanDMGiven "False"
+.TanDMModel "ConstTanD"
+.DispModelEps "None"
+.DispModelMu "None"
+.DispersiveFittingSchemeEps "Nth Order"
+.DispersiveFittingSchemeMu "Nth Order"
+.UseGeneralDispersionEps "False"
+.UseGeneralDispersionMu "False"
+.FrqType "all"
+.Type "Lossy metal"
+.SetMaterialUnit "GHz", "mm"
+.Mu "1.0"
+.Kappa "5.8e+007"
+.Rho "8930.0"
+.ThermalType "Normal"
+.ThermalConductivity "401.0"
+.HeatCapacity "0.39"
+.MetabolicRate "0"
+.BloodFlow "0"
+.VoxelConvection "0"
+.MechanicsType "Isotropic"
+.YoungsModulus "120"
+.PoissonsRatio "0.33"
+.ThermalExpansionRate "17"
+.Colour "1", "1", "0"
+.Wireframe "False"
+.Reflection "False"
+.Allowoutline "True"
+.Transparentoutline "False"
+.Transparency "0"
+.Create
+End With
+
+
+'@ new component: component1
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+Component.New "component1"
+
+
+'@ define cylinder: component1:Cylinder 1
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+With Cylinder 
+     .Reset 
+     .Name "Cylinder 1" 
+     .Component "component1" 
+     .Material "Copper (annealed)" 
+     .OuterRadius "R" 
+     .InnerRadius "0.0" 
+     .Axis "z" 
+     .Zrange "0", "L/2" 
+     .Xcenter "0" 
+     .Ycenter "0" 
+     .Segments "0" 
+     .Create 
+End With
+
+
+'@ move wcs
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+WCS.MoveWCS "local", "0.0", "0.0", "-g"
+
+
+'@ define cylinder: component1:Cylinder 2
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+With Cylinder 
+     .Reset 
+     .Name "Cylinder 2" 
+     .Component "component1" 
+     .Material "Copper (annealed)" 
+     .OuterRadius "R" 
+     .InnerRadius "0.0" 
+     .Axis "z" 
+     .Zrange "-L/2", "0" 
+     .Xcenter "0" 
+     .Ycenter "0" 
+     .Segments "0" 
+     .Create 
+End With
+
+
+'@ activate global coordinates
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+WCS.ActivateWCS "global"
+
+
+'@ define brick: component1:Gap
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+With Brick
+     .Reset 
+     .Name "Gap" 
+     .Component "component1" 
+     .Material "Vacuum" 
+     .Xrange "-R", "R" 
+     .Yrange "0", "0" 
+     .Zrange "-g", "0" 
+     .Create
+End With
+
+
+'@ pick edge
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+Pick.PickEdgeFromId "component1:Gap", "2", "2"
+
+
+'@ pick edge
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+Pick.PickEdgeFromId "component1:Gap", "4", "4"
+
+
+'@ define discrete face port: 1
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+With DiscreteFacePort 
+     .Reset 
+     .PortNumber "1" 
+     .Type "SParameter" 
+     .Label "" 
+     .Folder "" 
+     .Impedance "73" 
+     .VoltagePortImpedance "0.0" 
+     .VoltageAmplitude "1.0" 
+     .CurrentAmplitude "1.0" 
+     .SetP1 "True", "0", "0", "0" 
+     .SetP2 "True", "0", "0", "-0.3522" 
+     .LocalCoordinates "False" 
+     .InvertDirection "False" 
+     .CenterEdge "True" 
+     .Monitor "True" 
+     .UseProjection "False" 
+     .ReverseProjection "False" 
+     .Create 
+End With
+
+
+'@ define monitor: e-field (f=1)
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+With Monitor 
+     .Reset 
+     .Name "e-field (f=1)" 
+     .Dimension "Volume" 
+     .Domain "Frequency" 
+     .FieldType "Efield" 
+     .MonitorValue "1" 
+     .UseSubvolume "False" 
+     .Coordinates "Structure" 
+     .SetSubvolume "-0.14778", "0.14778", "-0.14778", "0.14778", "-35.5722", "35.22" 
+     .SetSubvolumeOffset "0.0", "0.0", "0.0", "0.0", "0.0", "0.0" 
+     .Create 
+End With
+
+
+'@ define monitor: h-field (f=1)
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+With Monitor 
+     .Reset 
+     .Name "h-field (f=1)" 
+     .Dimension "Volume" 
+     .Domain "Frequency" 
+     .FieldType "Hfield" 
+     .MonitorValue "1" 
+     .UseSubvolume "False" 
+     .Coordinates "Structure" 
+     .SetSubvolume "-0.14778", "0.14778", "-0.14778", "0.14778", "-35.5722", "35.22" 
+     .SetSubvolumeOffset "0.0", "0.0", "0.0", "0.0", "0.0", "0.0" 
+     .Create 
+End With
+
+
+'@ define farfield monitor: farfield (f=1)
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+With Monitor 
+     .Reset 
+     .Name "farfield (f=1)" 
+     .Domain "Frequency" 
+     .FieldType "Farfield" 
+     .MonitorValue "1" 
+     .ExportFarfieldSource "False" 
+     .UseSubvolume "False" 
+     .Coordinates "Structure" 
+     .SetSubvolume "-0.14778", "0.14778", "-0.14778", "0.14778", "-35.5722", "35.22" 
+     .SetSubvolumeOffset "10", "10", "10", "10", "10", "10" 
+     .SetSubvolumeOffsetType "FractionOfWavelength" 
+     .Create 
+End With
+
+
+'@ define frequency range
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+Solver.FrequencyRange "0.0", "2"
+
+
+'@ define time domain solver parameters
+
+'[VERSION]2018.0|27.0.2|20171026[/VERSION]
+Mesh.SetCreator "High Frequency" 
+
+With Solver 
+     .Method "Hexahedral"
+     .CalculationType "TD-S"
+     .StimulationPort "All"
+     .StimulationMode "All"
+     .SteadyStateLimit "-40"
+     .MeshAdaption "False"
+     .AutoNormImpedance "False"
+     .NormingImpedance "50"
+     .CalculateModesOnly "False"
+     .SParaSymmetry "False"
+     .StoreTDResultsInCache  "False"
+     .FullDeembedding "False"
+     .SuperimposePLWExcitation "False"
+     .UseSensitivityAnalysis "False"
+End With
+
+

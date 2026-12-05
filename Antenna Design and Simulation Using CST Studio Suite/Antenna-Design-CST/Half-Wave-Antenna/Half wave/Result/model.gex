@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaGeometryFile creator="MatrixCalc" version="20151207">
+  <Components>
+    <Shape name="Components\component1:Cylinder 1" id="1" visible="1" material="Copper (annealed)" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="1 2 3"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\component1:Cylinder 2" id="2" visible="1" material="Copper (annealed)" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="4 5 6"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\component1:gap" id="3" visible="1" material="Vacuum" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list=""/>
+        <Neg list=""/>
+        <DS list="7"/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Ports\port1" id="4" visible="1" material="$PortFaceMaterial$" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list=""/>
+        <Neg list=""/>
+        <DS list="8"/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+  </Components>
+  <SimulationDomain min="-79.89275360107 -79.89275360107 -161.8927459717" max="79.89275360107 79.89275360107 160.8927459717"/>
+  <Materials>
+    <Material name="air_0" priority="1">
+      <Drawstyle color="1 1 1" linestrength="1" transparency="0"/>
+    </Material>
+    <Material name="Copper (annealed)" priority="1">
+      <Drawstyle color="1 1 1" linestrength="1" transparency="0"/>
+    </Material>
+    <Material name="Vacuum" priority="1">
+      <Drawstyle color="1 1 1" linestrength="1" transparency="0"/>
+    </Material>
+    <Material name="PEC" priority="1">
+      <Drawstyle color="1 1 1" linestrength="1" transparency="0"/>
+    </Material>
+  </Materials>
+  <GeometryFile filename="3d.slm" type="slim" subdomain_id=""/>
+  <MeshType type="HEX"/>
+  <Groups/>
+  <HexMesh>
+    <Dimensions nx="23" ny="23" nz="53"/>
+    <MeshPlanesX values="-79.89275210526 -62.44085332935 -44.98895455343 -27.53705577752 -18.92265136164 -10.81966408573 -3.472636651922 -2.648424434614 -1.824212217307 -1 -0.5 0 0.5 1 1.824212217307 2.648424434614 3.472636651921 10.81966408573 18.92265136164 27.53705577752 44.98895455343 62.44085332935 79.89275210526"/>
+    <MeshPlanesY values="-79.89275210526 -62.44085332935 -44.98895455343 -27.53705577752 -18.92265136164 -10.81966408573 -3.472636651922 -2.648424434614 -1.824212217307 -1 -0.5 0 0.5 1 1.824212217307 2.648424434614 3.472636651921 10.81966408573 18.92265136164 27.53705577752 44.98895455343 62.44085332935 79.89275210526"/>
+    <MeshPlanesZ values="-161.8927521053 -144.4408533293 -126.9889545534 -109.5370557775 -100.9226513616 -92.81966408573 -85.47263665192 -84.64842443461 -83.82421221731 -83 -82.1771613245 -81.35432264901 -80.53148397351 -73.43277831862 -65.57458373896 -57.71638915931 -49.85819457965 -42 -34.14180542035 -26.28361084069 -18.42541626104 -10.56722168138 -3.468516026486 -2.64567735099 -1.822838675495 -1 -0.5 0 0.8228386754951 1.64567735099 2.468516026485 9.567221681382 17.42541626104 25.28361084069 33.14180542035 41 48.85819457965 56.71638915931 64.57458373896 72.43277831862 79.53148397351 80.35432264901 81.1771613245 82 82.82421221731 83.64842443461 84.47263665192 91.81966408573 99.92265136164 108.5370557775 125.9889545534 143.4408533293 160.8927521053"/>
+  </HexMesh>
+</MetaGeometryFile>

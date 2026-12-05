@@ -1,0 +1,19 @@
+[Version]
+2
+[Author]
+mahir
+[Mesh Cells]
+64,512
+[Mesh Type]
+Hexahedral
+[Last Problem Type]
+High Frequency
+[Last Solver Type]
+HF Time Domain
+[Last Solver Type Abb]
+t
+[Results]
+Time Domain: S-Parameter
+[Modeler Unique ID]
+5:dipole.cst?74607d402ffec3ba9320a0a2d03c01ac?8021:numberofparameters=4:port=1>mode=1>zre=0>zim=0:::z0?gap?r?l
+[Comment]

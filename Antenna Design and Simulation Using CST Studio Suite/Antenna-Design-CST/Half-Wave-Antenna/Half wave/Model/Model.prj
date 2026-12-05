@@ -1,0 +1,19 @@
+[Version]
+2
+[Author]
+mahir
+[Mesh Cells]
+25,168
+[Mesh Type]
+Hexahedral
+[Last Problem Type]
+High Frequency
+[Last Solver Type]
+HF Time Domain
+[Last Solver Type Abb]
+t
+[Results]
+Time Domain: S-Parameter
+[Modeler Unique ID]
+5:half wave.cst?dccd002bc18ca38785844d3b0c09c5af?9351:numberofparameters=3:port=1>mode=1>zre=0>zim=0:::g?l?r
+[Comment]

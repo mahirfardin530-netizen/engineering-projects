@@ -1,0 +1,258 @@
+*** Warning ***
+
+The monitor surface-current (f=4) is outside simulation frequency range and
+will be ignored.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor surface-current (f=4) is not supported and will be ignored. Please
+define an 'H-Field and Surface current monitor' instead.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor surface-current (f=5.5) is outside simulation frequency range and
+will be ignored.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor surface-current (f=5.5) is not supported and will be ignored.
+Please define an 'H-Field and Surface current monitor' instead.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor power (f=7) is outside simulation frequency range and will be
+ignored.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor h-field (f=7) is outside simulation frequency range and will be
+ignored.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor power (f=5.5) is outside simulation frequency range and will be
+ignored.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor h-field (f=5.5) is outside simulation frequency range and will be
+ignored.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor power (f=4) is outside simulation frequency range and will be
+ignored.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor h-field (f=4) is outside simulation frequency range and will be
+ignored.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor farfield (f=4) is outside the simulation frequency range and will
+be ignored.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor farfield (f=5.5) is outside the simulation frequency range and will
+be ignored.
+
+--------------------------------------------------------------------------------
+*** Warning ***
+
+The monitor farfield (f=7) is outside the simulation frequency range and will
+be ignored.
+
+--------------------------------------------------------------------------------
+Build version: 2018.0 Release from 2017-10-26 (change 556462)
+
+Starting adaptive port meshing.
+
+--------------------------------------------------------------------------------
+Mode calculation for port 1:
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+Using generalized port mode solver.
+
+--------------------------------------------------------------------------------
+  -------------------------------- F-Calc 1.5 --------------------------------
+  Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+  1      1      TE          255           6.79e-006     ---           2.675
+  ----------------------------------------------------------------------------
+
+Pass 1 successfully completed. 
+Adaptive port meshing finished. 
+
+--------------------------------------------------------------------------------
+
+Solver started at: 01:58 PM Saturday, 02. May 2026
+
+  Module:  Time Domain: S-Parameter (Win 64)
+  Version: 2018.0 Release from 2017-10-26 (change 556462)
+
+
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+======================================================================
+ Solver cycle: 1
+======================================================================
+
+Stimulation at port 1 (mode 1) 
+
+
+
+--------------------------------------------------------------------------------
+Units settings: 
+
+  Dimensions: mm
+  Frequency:  GHz
+  Time:       ns
+
+--------------------------------------------------------------------------------
+Mesh statistics:
+
+   Hexahedral mesh type: PBA [accuracy enhancement is enabled]
+
+   Parallelization type: domain decomposition
+      Number of parallel working threads: 2
+      Number of calculation domains used: 2
+
+   Used point accuracy enhancement value: 75.00%.
+   2026 May 02: 13:58:38: current system memory usage reached 60%
+   PBA fill limit: 98.63% (inverse)
+
+
+
+--------------------------------------------------------------------------------
+Using generalized port mode solver.
+
+--------------------------------------------------------------------------------
+Boundary conditions: 
+
+  YZsymmetry: none
+  XZsymmetry: none
+  XYsymmetry: none
+
+  Xmin: expanded open, 4 Layer, depth 47.9316 mm
+  Xmax: expanded open, 4 Layer, depth 43.341 mm
+
+  Ymin: expanded open, 4 Layer, depth 43.1549 mm
+  Ymax: expanded open, 4 Layer, depth 43.1549 mm
+
+  Zmin: expanded open, 4 Layer, depth 43.1549 mm
+  Zmax: expanded open, 4 Layer, depth 43.1549 mm
+
+  PML-Type: Convolution PML
+
+--------------------------------------------------------------------------------
+Frequency settings: 
+
+  Fmin:         1
+  Fmax:         2
+  Nfsteps(lin): 1001
+
+--------------------------------------------------------------------------------
+Waveguide boundaries:
+
+Port: 1
+
+  -------------------------------- F-Calc 1.5 --------------------------------
+  Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+  1      1      TE          255           6.79e-006     ---           2.675
+  ----------------------------------------------------------------------------
+
+*** Warning ***
+
+The following port mode is excited below its cutoff frequency: 1(1). 
+
+--------------------------------------------------------------------------------
+Field update statistics:
+
+  Number of components in total: 	953714
+  Number of TST elements:		14118
+
+Subcycling state:      Automatically deactivated
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Steady state energy criterion met, solver finished successfully.
+
+--------------------------------------------------------------------------------
+Frequency domain results normalized to default signal.
+
+
+--------------------------------------------------------------------------------
+
+  ----------------------------------------------------------------------------
+                      Peak memory used (kB)         Free physical memory (kB) 
+                                                    At begin     Minimum      
+  ----------------------------------------------------------------------------
+  Matrices calc.      247152                        7135212      6999020      
+  Solver run total    66024                         7260292      7045324      
+  ----------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Solver Statistics:
+
+  Hardware:
+     Computer name:                 	Ayon 
+
+     Number of CPU threads:             8
+     Hardware info:                  	Hardware Accelerator Device not activated
+
+  Number of mesh cells:             	154071
+  Excitation duration:              	7.10909750e+000 ns 
+  Calculation time for excitation:  	2 	s
+  Number of calculated pulse widths:	1.00575 
+  Steady state accuracy limit:      	-40	dB 
+  Simulated number of time steps:   	2310 
+  Maximum number of time steps:     	45935 
+  Time step width:
+     without subcycles:             	3.09523994e-003 ns
+     used:                          	3.09523994e-003 ns
+
+  Matrix calculation time:          	8 	s
+  Solver setup time:                	2 	s
+  Solver loop time:                 	2 	s
+  Solver post processing time:      	0 	s
+                                    	------------
+  Total solver time:                	12 	s
+
+--------------------------------------------------------------------------------
+
+  Adaptive port meshing time:       	3      	s
+  Total solver time (all cycles):   	12     	s
+                                    	------------
+  Total simulation time:            	15     	s
+
+--------------------------------------------------------------------------------
+Solver finished at: 01:58 PM Saturday, 02. May 2026
+
+
+
+--------------------------------------------------------------------------------

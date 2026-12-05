@@ -1,0 +1,149 @@
+
+Solver started at: 04:31 PM Saturday, 25. April 2026
+
+  Module:  Time Domain: S-Parameter (Win 64)
+  Version: 2018.0 Release from 2017-10-26 (change 556462)
+
+
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+======================================================================
+ Solver cycle: 1
+======================================================================
+
+Stimulation at discrete port 1 
+
+
+
+--------------------------------------------------------------------------------
+Units settings: 
+
+  Dimensions: mm
+  Frequency:  GHz
+  Time:       ns
+
+--------------------------------------------------------------------------------
+The following discrete edge port is connected to metal material:
+	1
+
+--------------------------------------------------------------------------------
+Mesh statistics:
+
+   Hexahedral mesh type: PBA [accuracy enhancement is enabled]
+
+   Parallelization type: domain decomposition
+      Number of parallel working threads: 2
+      Number of calculation domains used: 2
+
+   PBA fill limit: 99.00% (inverse)
+
+
+
+--------------------------------------------------------------------------------
+Boundary conditions: 
+
+  YZsymmetry: none
+  XZsymmetry: none
+  XYsymmetry: none
+
+  Xmin: expanded open, 4 Layer, depth 35.4652 mm
+  Xmax: expanded open, 4 Layer, depth 35.4652 mm
+
+  Ymin: expanded open, 4 Layer, depth 35.4652 mm
+  Ymax: expanded open, 4 Layer, depth 35.4652 mm
+
+  Zmin: expanded open, 4 Layer, depth 35.4652 mm
+  Zmax: expanded open, 4 Layer, depth 35.4652 mm
+
+  PML-Type: Convolution PML
+
+--------------------------------------------------------------------------------
+Frequency settings: 
+
+  Fmin:         0
+  Fmax:         2
+  Nfsteps(lin): 1001
+
+--------------------------------------------------------------------------------
+Port: 1
+
+  Discrete element, reference impedance = 50 Ohm
+
+--------------------------------------------------------------------------------
+Field update statistics:
+
+  Number of components in total: 	402367
+  Number of lossy metal components:	1944
+
+Subcycling state:      Automatically deactivated
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Steady state energy criterion met, solver finished successfully.
+
+--------------------------------------------------------------------------------
+Frequency domain results normalized to default signal.
+
+
+--------------------------------------------------------------------------------
+
+  ----------------------------------------------------------------------------
+                      Peak memory used (kB)         Free physical memory (kB) 
+                                                    At begin     Minimum      
+  ----------------------------------------------------------------------------
+  CAD preparation     22012                         8431740      8431740      
+  Matrices calc.      64764                         8365652      8365652      
+  Solver run total    50780                         8445524      8407364      
+  ----------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Solver Statistics:
+
+  Hardware:
+     Computer name:                 	Ayon 
+
+     Number of CPU threads:             8
+     Hardware info:                  	Hardware Accelerator Device not activated
+
+  Number of mesh cells:             	64512
+  Excitation duration:              	1.77727437e+000 ns 
+  Calculation time for excitation:  	1 	s
+  Number of calculated pulse widths:	3.86471 
+  Steady state accuracy limit:      	-40	dB 
+  Simulated number of time steps:   	8815 
+  Maximum number of time steps:     	45617 
+  Time step width:
+     without subcycles:             	7.79201187e-004 ns
+     used:                          	7.79201187e-004 ns
+
+  CAD preparation time:          	0      	s
+  Matrix calculation time:          	3 	s
+  Solver setup time:                	1 	s
+  Solver loop time:                 	5 	s
+  Solver post processing time:      	0 	s
+                                    	------------
+  Total solver time:                	9 	s
+
+--------------------------------------------------------------------------------
+
+  Adaptive port meshing time:       	0      	s
+  Total solver time (all cycles):   	9      	s
+                                    	------------
+  Total simulation time:            	9      	s
+
+--------------------------------------------------------------------------------
+Solver finished at: 04:32 PM Saturday, 25. April 2026
+
+
+
+--------------------------------------------------------------------------------
+Creating parametric 1D results for Run ID 1
+
+--------------------------------------------------------------------------------

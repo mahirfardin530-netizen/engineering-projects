@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaGeometryFile creator="MatrixCalc" version="20151207">
+  <Components>
+    <Shape name="Components\component1:Cylinder 1" id="1" visible="1" material="Copper (annealed)" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="1 2 3"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\component1:Cylinder 2" id="2" visible="1" material="Copper (annealed)" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="4 5 6"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\component1:Gap" id="3" visible="1" material="Vacuum" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list=""/>
+        <Neg list=""/>
+        <DS list="7"/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Ports\port1" id="4" visible="1" material="$PortFaceMaterial$" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list=""/>
+        <Neg list=""/>
+        <DS list="8"/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+  </Components>
+  <SimulationDomain min="-75.09589385986 -75.09589385986 -110.5203170776" max="75.09589385986 75.09589385986 110.1681137085"/>
+  <Materials>
+    <Material name="air_0" priority="1">
+      <Drawstyle color="1 1 1" linestrength="1" transparency="0"/>
+    </Material>
+    <Material name="Copper (annealed)" priority="1">
+      <Drawstyle color="1 1 1" linestrength="1" transparency="0"/>
+    </Material>
+    <Material name="Vacuum" priority="1">
+      <Drawstyle color="1 1 1" linestrength="1" transparency="0"/>
+    </Material>
+    <Material name="PEC" priority="1">
+      <Drawstyle color="1 1 1" linestrength="1" transparency="0"/>
+    </Material>
+  </Materials>
+  <GeometryFile filename="3d.slm" type="slim" subdomain_id=""/>
+  <MeshType type="HEX"/>
+  <Groups/>
+  <HexMesh>
+    <Dimensions nx="28" ny="27" nz="60"/>
+    <MeshPlanesX values="-75.0958945 -65.98650297803 -56.87711145606 -47.76771993409 -38.65832841212 -29.54893689015 -20.43954536817 -11.3301538462 -7.768398512372 -4.342635856588 -1.207807161218 -0.854464774145 -0.5011223870725 -0.14778 0.14778 0.5011223870726 0.8544647741451 1.207807161218 4.342635856589 7.768398512372 11.3301538462 20.43954536817 29.54893689015 38.65832841211 47.76771993408 56.87711145605 65.98650297802 75.0958945"/>
+    <MeshPlanesY values="-75.0958945 -65.50153818592 -55.90718187184 -46.31282555776 -36.71846924368 -27.1241129296 -17.52975661551 -9.956653308825 -6.46672873267 -2.976804156514 -1.061087167557 -0.7073914450379 -0.3536957225189 0 0.353695722519 0.707391445038 1.061087167557 2.976804156514 6.46672873267 9.956653308825 17.52975661551 27.12411292959 36.71846924367 46.31282555775 55.90718187183 65.50153818591 75.0958945"/>
+    <MeshPlanesZ values="-110.5203145 -101.3973678323 -92.27442116456 -83.15147449685 -74.02852782913 -64.90558116141 -55.78263449369 -46.65968782597 -43.1618011409 -39.73418611384 -36.63225828998 -36.27890552665 -35.92555276333 -35.5722 -35.21914349166 -34.86608698332 -34.51303047498 -31.46404749093 -28.0885856182 -24.71312374547 -21.33766187273 -17.9622 -14.58673812727 -11.21127625453 -7.835814381802 -4.460352509069 -1.411369525019 -1.05831301668 -0.7052565083397 -0.3522 0 0.3530565083398 0.7061130166796 1.059169525019 4.10815250907 7.483614381802 10.85907625453 14.23453812727 17.61 20.98546187273 24.36092374547 27.7363856182 31.11184749093 34.16083047498 34.51388698332 34.86694349166 35.22 35.57335276333 35.92670552665 36.28005828998 39.38198611384 42.8096011409 46.30748782597 55.43043449369 64.55338116141 73.67632782912 82.79927449684 91.92222116456 101.0451678323 110.1681145"/>
+  </HexMesh>
+</MetaGeometryFile>

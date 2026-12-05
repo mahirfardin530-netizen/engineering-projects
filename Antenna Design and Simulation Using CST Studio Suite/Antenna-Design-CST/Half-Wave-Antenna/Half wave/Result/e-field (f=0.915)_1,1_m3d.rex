@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaResultFile creator="Solver HFTD - Field 3DFD Monitor" version="20170330">
+  <SpecialMaterials>
+    <Background type="NORMAL"/>
+    <Material name="Copper (annealed)" type="FIELDFREE"/>
+    <Material name="PEC" type="FIELDFREE"/>
+  </SpecialMaterials>
+  <SimulationProperties dB_Amplitude="20" encoded_unit="&amp;U:V^1.:m^-1" fieldname="&lt;name missing&gt;" fieldtype="E-Field" frequency="0.91500002145767211914" label=""/>
+  <MetaGeometryFile filename="model.gex" lod="1"/>
+  <ResultGroups num_steps="1">
+    <Frame index="0" tfo="e-field (f=0.915)_1,1_m3d.tfo">
+      <FieldResultFile filename="e-field (f=0.915)_1,1.m3d" type="m3d"/>
+    </Frame>
+  </ResultGroups>
+  <ResultDataType complex="1" timedomain="0" vector="1"/>
+  <SimulationDomain min="-79.89275360107 -79.89275360107 -161.8927459717" max="79.89275360107 79.89275360107 160.8927459717"/>
+  <PlotSettings Clipping="Possible" Plot="4" ignore_symmetry="0" deformation="0"/>
+  <Source type="SOLVER"/>
+</MetaResultFile>

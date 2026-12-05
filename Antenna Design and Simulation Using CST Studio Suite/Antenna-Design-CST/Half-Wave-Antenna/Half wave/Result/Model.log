@@ -1,0 +1,429 @@
+Defined reference frequency for open boundary condition (0.95 GHz) is larger
+than the lowest relevant system frequency (monitor at 0.915 GHz).
+Please check open boundary settings to ensure accurate monitor results for the
+lowest frequency of interest.
+
+--------------------------------------------------------------------------------
+
+Solver started at: 11:20 PM Tuesday, 06. January 2026
+
+  Module:  Time Domain: S-Parameter (Win 64)
+  Version: 2018.0 Release from 2017-10-26 (change 556462)
+
+
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+======================================================================
+ Solver cycle: 1
+======================================================================
+
+Stimulation at discrete port 1 
+
+
+
+--------------------------------------------------------------------------------
+Units settings: 
+
+  Dimensions: mm
+  Frequency:  GHz
+  Time:       ns
+
+--------------------------------------------------------------------------------
+The following discrete face port is connected to metal material:
+	1
+
+--------------------------------------------------------------------------------
+Mesh statistics:
+
+   Hexahedral mesh type: PBA [accuracy enhancement is enabled]
+
+   Parallelization type: domain decomposition
+      Number of parallel working threads: 1
+      Number of calculation domains used: 1
+
+   PBA fill limit: 99.00% (inverse)
+
+
+
+--------------------------------------------------------------------------------
+Boundary conditions: 
+
+  YZsymmetry: none
+  XZsymmetry: none
+  XYsymmetry: none
+
+  Xmin: expanded open, 4 Layer, depth 69.8076 mm
+  Xmax: expanded open, 4 Layer, depth 69.8076 mm
+
+  Ymin: expanded open, 4 Layer, depth 69.8076 mm
+  Ymax: expanded open, 4 Layer, depth 69.8076 mm
+
+  Zmin: expanded open, 4 Layer, depth 69.8076 mm
+  Zmax: expanded open, 4 Layer, depth 69.8076 mm
+
+  PML-Type: Convolution PML
+
+--------------------------------------------------------------------------------
+Frequency settings: 
+
+  Fmin:         0.8
+  Fmax:         1.1
+  Nfsteps(lin): 1001
+
+--------------------------------------------------------------------------------
+Port: 1
+
+  Discrete element, reference impedance = 73 Ohm
+
+--------------------------------------------------------------------------------
+Field update statistics:
+
+  Number of components in total: 	159420
+  Number of lossy metal components:	864
+
+Subcycling state:      Automatically deactivated
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Steady state energy criterion met, solver finished successfully.
+
+--------------------------------------------------------------------------------
+Frequency domain results normalized to default signal.
+
+
+--------------------------------------------------------------------------------
+
+  ----------------------------------------------------------------------------
+                      Peak memory used (kB)         Free physical memory (kB) 
+                                                    At begin     Minimum      
+  ----------------------------------------------------------------------------
+  CAD preparation     22324                         9142456      9142456      
+  Matrices calc.      24976                         9084284      9084284      
+  Solver run total    45708                         9160344      9127212      
+  ----------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Solver Statistics:
+
+  Hardware:
+     Computer name:                 	Ayon 
+
+     Number of CPU threads:             8
+     Hardware info:                  	Hardware Accelerator Device not activated
+
+  Number of mesh cells:             	25168
+  Excitation duration:              	2.36969917e+001 ns 
+  Calculation time for excitation:  	7 	s
+  Number of calculated pulse widths:	1.0027 
+  Steady state accuracy limit:      	-40	dB 
+  Simulated number of time steps:   	27378 
+  Maximum number of time steps:     	546084 
+  Time step width:
+     without subcycles:             	8.67888000e-004 ns
+     used:                          	8.67888000e-004 ns
+
+  CAD preparation time:          	0      	s
+  Matrix calculation time:          	3 	s
+  Solver setup time:                	1 	s
+  Solver loop time:                 	7 	s
+  Solver post processing time:      	1 	s
+                                    	------------
+  Total solver time:                	12 	s
+
+--------------------------------------------------------------------------------
+
+  Adaptive port meshing time:       	0      	s
+  Total solver time (all cycles):   	12     	s
+                                    	------------
+  Total simulation time:            	12     	s
+
+--------------------------------------------------------------------------------
+Solver finished at: 11:20 PM Tuesday, 06. January 2026
+
+
+
+--------------------------------------------------------------------------------
+Creating parametric 1D results for Run ID 1
+
+--------------------------------------------------------------------------------
+Defined reference frequency for open boundary condition (0.95 GHz) is larger
+than the lowest relevant system frequency (monitor at 0.915 GHz).
+Please check open boundary settings to ensure accurate monitor results for the
+lowest frequency of interest.
+
+--------------------------------------------------------------------------------
+
+Solver started at: 11:43 PM Tuesday, 06. January 2026
+
+  Module:  Time Domain: S-Parameter (Win 64)
+  Version: 2018.0 Release from 2017-10-26 (change 556462)
+
+
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+======================================================================
+ Solver cycle: 1
+======================================================================
+
+Stimulation at discrete port 1 
+
+
+
+--------------------------------------------------------------------------------
+Units settings: 
+
+  Dimensions: mm
+  Frequency:  GHz
+  Time:       ns
+
+--------------------------------------------------------------------------------
+Boundary conditions: 
+
+  YZsymmetry: none
+  XZsymmetry: none
+  XYsymmetry: none
+
+  Xmin: expanded open, 4 Layer, depth 69.8076 mm
+  Xmax: expanded open, 4 Layer, depth 69.8076 mm
+
+  Ymin: expanded open, 4 Layer, depth 69.8076 mm
+  Ymax: expanded open, 4 Layer, depth 69.8076 mm
+
+  Zmin: expanded open, 4 Layer, depth 69.8076 mm
+  Zmax: expanded open, 4 Layer, depth 69.8076 mm
+
+  PML-Type: Convolution PML
+
+--------------------------------------------------------------------------------
+Frequency settings: 
+
+  Fmin:         0.8
+  Fmax:         1.1
+  Nfsteps(lin): 1001
+
+--------------------------------------------------------------------------------
+Port: 1
+
+  Discrete element, reference impedance = 73 Ohm
+
+--------------------------------------------------------------------------------
+Field update statistics:
+
+  Number of components in total: 	159420
+  Number of lossy metal components:	864
+
+Subcycling state:      Automatically deactivated
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Steady state energy criterion met, solver finished successfully.
+
+--------------------------------------------------------------------------------
+Frequency domain results normalized to default signal.
+
+
+--------------------------------------------------------------------------------
+
+  ----------------------------------------------------------------------------
+                      Peak memory used (kB)         Free physical memory (kB) 
+                                                    At begin     Minimum      
+  ----------------------------------------------------------------------------
+  CAD preparation     22324                         9142456      9142456      
+  Matrices calc.      24976                         9084284      9084284      
+  Solver run total    46128                         9515952      9515952      
+  ----------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Solver Statistics:
+
+  Hardware:
+     Computer name:                 	Ayon 
+
+     Number of CPU threads:             8
+     Hardware info:                  	Hardware Accelerator Device not activated
+
+  Number of mesh cells:             	25168
+  Excitation duration:              	2.36969917e+001 ns 
+  Calculation time for excitation:  	7 	s
+  Number of calculated pulse widths:	1.0027 
+  Steady state accuracy limit:      	-40	dB 
+  Simulated number of time steps:   	27378 
+  Maximum number of time steps:     	546084 
+  Time step width:
+     without subcycles:             	8.67888000e-004 ns
+     used:                          	8.67888000e-004 ns
+
+  Reloading matrices:               	0 	s
+  Solver setup time:                	2 	s
+  Solver loop time:                 	7 	s
+  Solver post processing time:      	0 	s
+                                    	------------
+  Total solver time:                	9 	s
+
+--------------------------------------------------------------------------------
+
+  Adaptive port meshing time:       	0      	s
+  Total solver time (all cycles):   	9      	s
+                                    	------------
+  Total simulation time:            	9      	s
+
+--------------------------------------------------------------------------------
+Solver finished at: 11:44 PM Tuesday, 06. January 2026
+
+
+
+--------------------------------------------------------------------------------
+Creating parametric 1D results for Run ID 1
+
+--------------------------------------------------------------------------------
+Defined reference frequency for open boundary condition (0.95 GHz) is larger
+than the lowest relevant system frequency (monitor at 0.915 GHz).
+Please check open boundary settings to ensure accurate monitor results for the
+lowest frequency of interest.
+
+--------------------------------------------------------------------------------
+
+Solver started at: 01:55 PM Friday, 09. January 2026
+
+  Module:  Time Domain: S-Parameter (Win 64)
+  Version: 2018.0 Release from 2017-10-26 (change 556462)
+
+
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+======================================================================
+ Solver cycle: 1
+======================================================================
+
+Stimulation at discrete port 1 
+
+
+
+--------------------------------------------------------------------------------
+Units settings: 
+
+  Dimensions: mm
+  Frequency:  GHz
+  Time:       ns
+
+--------------------------------------------------------------------------------
+Boundary conditions: 
+
+  YZsymmetry: none
+  XZsymmetry: none
+  XYsymmetry: none
+
+  Xmin: expanded open, 4 Layer, depth 69.8076 mm
+  Xmax: expanded open, 4 Layer, depth 69.8076 mm
+
+  Ymin: expanded open, 4 Layer, depth 69.8076 mm
+  Ymax: expanded open, 4 Layer, depth 69.8076 mm
+
+  Zmin: expanded open, 4 Layer, depth 69.8076 mm
+  Zmax: expanded open, 4 Layer, depth 69.8076 mm
+
+  PML-Type: Convolution PML
+
+--------------------------------------------------------------------------------
+Frequency settings: 
+
+  Fmin:         0.8
+  Fmax:         1.1
+  Nfsteps(lin): 1001
+
+--------------------------------------------------------------------------------
+Port: 1
+
+  Discrete element, reference impedance = 73 Ohm
+
+--------------------------------------------------------------------------------
+Field update statistics:
+
+  Number of components in total: 	159420
+  Number of lossy metal components:	864
+
+Subcycling state:      Automatically deactivated
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Steady state energy criterion met, solver finished successfully.
+
+--------------------------------------------------------------------------------
+Frequency domain results normalized to default signal.
+
+
+--------------------------------------------------------------------------------
+
+  ----------------------------------------------------------------------------
+                      Peak memory used (kB)         Free physical memory (kB) 
+                                                    At begin     Minimum      
+  ----------------------------------------------------------------------------
+  CAD preparation     22324                         9142456      9142456      
+  Matrices calc.      24976                         9084284      9084284      
+  Solver run total    45464                         5536420      5492376      
+  ----------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Solver Statistics:
+
+  Hardware:
+     Computer name:                 	Ayon 
+
+     Number of CPU threads:             8
+     Hardware info:                  	Hardware Accelerator Device not activated
+
+  Number of mesh cells:             	25168
+  Excitation duration:              	2.36969917e+001 ns 
+  Calculation time for excitation:  	7 	s
+  Number of calculated pulse widths:	1.0027 
+  Steady state accuracy limit:      	-40	dB 
+  Simulated number of time steps:   	27378 
+  Maximum number of time steps:     	546084 
+  Time step width:
+     without subcycles:             	8.67888000e-004 ns
+     used:                          	8.67888000e-004 ns
+
+  Reloading matrices:               	0 	s
+  Solver setup time:                	2 	s
+  Solver loop time:                 	7 	s
+  Solver post processing time:      	1 	s
+                                    	------------
+  Total solver time:                	10 	s
+
+--------------------------------------------------------------------------------
+
+  Adaptive port meshing time:       	0      	s
+  Total solver time (all cycles):   	10     	s
+                                    	------------
+  Total simulation time:            	10     	s
+
+--------------------------------------------------------------------------------
+Solver finished at: 01:55 PM Friday, 09. January 2026
+
+
+
+--------------------------------------------------------------------------------
+Creating parametric 1D results for Run ID 1
+
+--------------------------------------------------------------------------------

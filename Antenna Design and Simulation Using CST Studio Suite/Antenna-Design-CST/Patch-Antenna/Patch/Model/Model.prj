@@ -1,0 +1,19 @@
+[Version]
+2
+[Author]
+mahir
+[Mesh Cells]
+95,760
+[Mesh Type]
+Hexahedral
+[Last Problem Type]
+High Frequency
+[Last Solver Type]
+HF Time Domain
+[Last Solver Type Abb]
+t
+[Results]
+Time Domain: S-Parameter
+[Modeler Unique ID]
+5:patch.cst?319955ef2d19bd42b418b7e6fd4bcf63?8186:numberofparameters=8:port=1>mode=1>zre=0>zim=0:::insl?insw?txw?antl?antw?subd?subl?subw
+[Comment]

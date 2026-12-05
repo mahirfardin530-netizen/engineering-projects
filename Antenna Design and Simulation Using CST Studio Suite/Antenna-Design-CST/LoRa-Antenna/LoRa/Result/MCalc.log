@@ -1,0 +1,145 @@
+<<<<<<<<<<<<<<<<<<<<<<<<<<<
+2026 Jan 09 (Fri): 16:59:32
+<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+======================
+Mesher selection: FPBA
+======================
+
+=========================================================================================================================
+matrixcalc: Thread pinning failed with error: error in initialization of cpu core iterator, invalid socket id provided, 1
+=========================================================================================================================
+
+========================================================================
+Processing CAD model (for field results)
+	[Improved internal geometry representation]
+	[Accuracy improvement for long shapes in inhomogeneous mesh regions]
+Version 2018.0 (build 20171026)
+PBA version 20171026
+2026 Jan 09 (Fri): 16:59:32
+========================================================================
+
+===========================================
+Finished CAD processing (for field results)
+===========================================
+
+========================================================================
+Processing CAD model
+	[Improved internal geometry representation]
+	[Accuracy improvement for long shapes in inhomogeneous mesh regions]
+Version 2018.0 (build 20171026)
+PBA version 20171026
+2026 Jan 09 (Fri): 16:59:32
+========================================================================
+
+----------------------------------------------
+Used point accuracy enhancement value: 75.00%.
+----------------------------------------------
+
+=============================================================================
+Mesh statistics:
+-----------------------------------------------------------------------------
+Minimum edge length (x): 0.296 @ mesh line 13 (x)
+Maximum edge length (x): 9.11 @ mesh line 26 (x)
+Minimum face area (x): 0.125 @ mesh lines 12 | 29 (y | z)
+Maximum face area (x): 87.5 @ mesh lines 25 | 56 (y | z)
+Minimum edge length (y): 0.354 @ mesh line 12 (y)
+Maximum edge length (y): 9.59 @ mesh line 25 (y)
+Minimum face area (y): 0.104 @ mesh lines 29 | 13 (z | x)
+Maximum face area (y): 83.1 @ mesh lines 56 | 26 (z | x)
+Minimum edge length (z): 0.352 @ mesh line 29 (z)
+Maximum edge length (z): 9.12 @ mesh line 56 (z)
+Minimum face area (z): 0.105 @ mesh lines 13 | 12 (x | y)
+Maximum face area (z): 87.4 @ mesh lines 26 | 25 (x | y)
+Maximum mesh face aspect ratio (x): 27.2 : 1.0  @ mesh lines 25 | 29 (y | z)
+Maximum mesh face aspect ratio (y): 30.9 : 1.0  @ mesh lines 56 | 13 (z | x)
+Maximum mesh face aspect ratio (z): 32.5 : 1.0  @ mesh lines 13 | 25 (x | y)
+=============================================================================
+
+=============================================================================
+Available resources to store TST cells: 2147438287 (4734211.39% of mesh size)
+=============================================================================
+
+=======================
+Finished CAD processing
+=======================
+
+------------------------------------------------------------
+Parallelization Info
+------------------------------------------------------------
+Number of concurrent threads: 1
+Number of node domains: 1
+Number of mesh cells: 41418
+------------------------------------------------------------
+Node order
+0
+------------------------------------------------------------
+
+1xN000:  <<<<<<<<<<<<<<<<<<<<<<<<<<<
+         2026 Jan 09 (Fri): 16:59:33
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+1xN000:  =========================================================================================================================
+
+         matrixcalc: Thread pinning failed with error: error in initialization of cpu core iterator, invalid socket id provided, 1
+         =========================================================================================================================
+
+1xN000:  ===============================
+         Matrix computation (PBA)
+         Version 2018.0 (build 20171026)
+         PBA version 20171026
+         2026 Jan 09 (Fri): 16:59:33
+         ===============================
+
+1xN000:  Shapes are ordered to support shape wise matrix storage
+1xN000:  ssssssssssssssssssssssssssssssssssssssssss
+         # of curls with SI accuracy enhancement: 0
+         ssssssssssssssssssssssssssssssssssssssssss
+
+1xN000:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 99.00% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 99.00
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN000:  discrete face port "1" is connected to metal material.
+1xN000:  ----------------------------------------------------------------
+         The following discrete face port is connected to metal material:
+         	1
+         ----------------------------------------------------------------
+
+1xN000:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN000:  >>>>>>>>>>>>>>>>>>>>>>>>>>>
+         2026 Jan 09 (Fri): 16:59:34
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>
+2026 Jan 09 (Fri): 16:59:35
+>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+--------------------------------
+# of staircase filled cells: 0
+# of staircase filled areas: 0
+# of staircase filled edges: 0
+# of faces above fill limit: 0
+# of edges with FPBA topology: 0
+--------------------------------
+
